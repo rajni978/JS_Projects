@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+
+label {
+  display: block;
+  text-align: left;
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #667eea;
+}
+
+.tip-btn {
+  padding: 7px 12px;
+  margin: 6px 4px;
+  border: none;
+  border-radius: 6px;
+  background: #f0f0f0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tip-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+h3 {
+  margin-top: 15px;
+  font-size: 20px;
+  color: #333;
+}
+
+#reset {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4d4d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#reset:hover {
+  background: #e60000;
+}
+
+#customTipInput {
+    display:none;
+  width:80px;
+  margin-top:8px;
+}
+#errorMsg {
+    color:red;
+    font-size: 14px;
+}
+
+.people-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+.people-box button {
+  padding: 6px 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#peopleCount {
+  font-weight: bold;
+  font-size: 18px;
+}
